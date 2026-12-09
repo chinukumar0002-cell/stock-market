@@ -1,0 +1,356 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stock Market Pro</title>
+
+<style>
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+body{
+ font-family:Arial,sans-serif;
+ background:#070d19;
+ color:#fff;
+ display:flex;
+ justify-content:center;
+}
+
+.container{
+ width:100%;
+ max-width:420px;
+ min-height:100vh;
+ padding:20px;
+ background:linear-gradient(180deg,#101d32,#070d19);
+}
+
+header{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ padding:8px 0 20px;
+}
+
+.logo{
+ color:#ffc94a;
+ font-size:20px;
+ font-weight:bold;
+}
+
+.menu{
+ color:#aab8cc;
+ font-size:13px;
+}
+
+.hero{
+ text-align:center;
+ padding:25px 10px;
+}
+
+.profile{
+ width:105px;
+ height:105px;
+ border-radius:50%;
+ border:3px solid #ffc94a;
+ padding:4px;
+ margin:0 auto 18px;
+}
+
+.profile img{
+ width:100%;
+ height:100%;
+ border-radius:50%;
+ object-fit:cover;
+}
+
+.tag{
+ display:inline-block;
+ background:#1c304b;
+ color:#ffc94a;
+ border:1px solid #344b68;
+ padding:7px 15px;
+ border-radius:30px;
+ font-size:11px;
+ margin-bottom:15px;
+}
+
+h1{
+ font-size:31px;
+ line-height:1.25;
+ margin-bottom:12px;
+}
+
+h1 span{
+ color:#ffc94a;
+}
+
+.hero p{
+ color:#aab7c9;
+ font-size:14px;
+ line-height:1.7;
+}
+
+.btn{
+ display:block;
+ text-decoration:none;
+ text-align:center;
+ padding:15px;
+ border-radius:10px;
+ font-weight:bold;
+ margin-top:20px;
+}
+
+.primary{
+ background:linear-gradient(90deg,#ffc94a,#e9a91d);
+ color:#101725;
+}
+
+.secondary{
+ border:1px solid #ffc94a;
+ color:#ffc94a;
+}
+
+.stats{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:9px;
+ margin:20px 0;
+}
+
+.stat{
+ background:#13233a;
+ padding:15px 5px;
+ text-align:center;
+ border:1px solid #263b56;
+ border-radius:10px;
+}
+
+.stat h2{
+ color:#ffc94a;
+ font-size:18px;
+}
+
+.stat p{
+ font-size:10px;
+ color:#aab7c9;
+ margin-top:6px;
+}
+
+.section{
+ margin-top:30px;
+}
+
+.section h2{
+ font-size:21px;
+ margin-bottom:15px;
+}
+
+.section h2 span{
+ color:#ffc94a;
+}
+
+.feature{
+ background:#13233a;
+ border:1px solid #273c56;
+ padding:15px;
+ border-radius:12px;
+ margin-bottom:12px;
+ display:flex;
+ gap:13px;
+ align-items:center;
+}
+
+.icon{
+ font-size:25px;
+}
+
+.feature h3{
+ font-size:15px;
+ margin-bottom:5px;
+}
+
+.feature p{
+ font-size:12px;
+ color:#aab7c9;
+ line-height:1.5;
+}
+
+.learning{
+ background:linear-gradient(135deg,#172d49,#101a2c);
+ border:1px solid #3d5069;
+ padding:18px;
+ border-radius:13px;
+}
+
+.learning ul{
+ list-style:none;
+}
+
+.learning li{
+ padding:10px 0;
+ color:#dce5f1;
+ font-size:13px;
+ border-bottom:1px solid #2c3e55;
+}
+
+.learning li:last-child{
+ border:0;
+}
+
+.learning li span{
+ color:#ffc94a;
+ margin-right:8px;
+}
+
+.disclaimer{
+ color:#8291a7;
+ font-size:10px;
+ line-height:1.6;
+ margin-top:25px;
+ text-align:center;
+}
+
+footer{
+ text-align:center;
+ padding:20px 0;
+ color:#8796aa;
+ font-size:11px;
+}
+
+.bottom-btn{
+ position:sticky;
+ bottom:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+ <div class="logo">📈 STOCK PRO</div>
+ <div class="menu">MARKET EDUCATION</div>
+</header>
+
+<section class="hero">
+
+ <div class="profile">
+  <!-- Apni image yahan add karein -->
+  <img src="https://placehold.co/200x200/172d49/ffc94a?text=LOGO" alt="Logo">
+ </div>
+
+ <div class="tag">★ STOCK MARKET LEARNING</div>
+
+ <h1>Learn Trading<br>
+ <span>Build Your Knowledge</span></h1>
+
+ <p>
+ Stock Market ki duniya ko samjhein.
+ Technical Analysis, Chart Reading aur
+ Trading Education ek hi jagah.
+ </p>
+
+ <a href="https://t.me/YOUR_CHANNEL" class="btn primary">
+ JOIN TELEGRAM CHANNEL →
+ </a>
+
+ <a href="#learning" class="btn secondary">
+ EXPLORE LEARNING
+ </a>
+
+</section>
+
+<div class="stats">
+ <div class="stat">
+  <h2>📊</h2>
+  <p>Market Basics</p>
+ </div>
+ <div class="stat">
+  <h2>📈</h2>
+  <p>Chart Reading</p>
+ </div>
+ <div class="stat">
+  <h2>🎯</h2>
+  <p>Risk Education</p>
+ </div>
+</div>
+
+<section class="section">
+ <h2>Why Choose <span>Us?</span></h2>
+
+ <div class="feature">
+  <div class="icon">📚</div>
+  <div>
+   <h3>Trading Education</h3>
+   <p>Stock market ke basic concepts ko aasani se samjhein.</p>
+  </div>
+ </div>
+
+ <div class="feature">
+  <div class="icon">📉</div>
+  <div>
+   <h3>Technical Analysis</h3>
+   <p>Charts, trends aur indicators ki knowledge hasil karein.</p>
+  </div>
+ </div>
+
+ <div class="feature">
+  <div class="icon">🛡️</div>
+  <div>
+   <h3>Risk Management</h3>
+   <p>Risk aur capital management ke principles seekhein.</p>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="learning">
+ <h2>What You Will <span>Learn</span></h2>
+
+ <div class="learning">
+  <ul>
+   <li><span>✔</span> Stock Market Basics</li>
+   <li><span>✔</span> Candlestick Patterns</li>
+   <li><span>✔</span> Support & Resistance</li>
+   <li><span>✔</span> Technical Indicators</li>
+   <li><span>✔</span> Trading Psychology</li>
+   <li><span>✔</span> Risk Management</li>
+  </ul>
+ </div>
+</section>
+
+<section class="section">
+ <h2>Join Our <span>Community</span></h2>
+ <p style="color:#aab7c9;font-size:13px;line-height:1.7;">
+ Stock market learning aur educational updates
+ ke liye hamare Telegram channel se judein.
+ </p>
+
+ <div class="bottom-btn">
+  <a href="https://t.me/YOUR_CHANNEL" class="btn primary">
+  TELEGRAM JOIN NOW →
+  </a>
+ </div>
+</section>
+
+<p class="disclaimer">
+ Disclaimer: This page is for educational purposes only.
+ Stock market investments are subject to market risks.
+ No guaranteed returns or profits are promised.
+ Please consult a SEBI-registered investment adviser
+ before making investment decisions.
+</p>
+
+<footer>
+ © 2026 STOCK PRO | All Rights Reserved
+</footer>
+
+</div>
+</body>
+</html>
